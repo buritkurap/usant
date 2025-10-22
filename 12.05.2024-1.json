@@ -1,0 +1,25 @@
+{
+    "name": "Tina Miller",
+    "age": 114,
+    "address": {
+        "street": "Randolph Course",
+        "city": "North Kathy",
+        "state": "Nevada",
+        "zip": "08739"
+    },
+    "contact": {
+        "phone": "726-368-5336x18964",
+        "servicePhone": "800240116"
+    },
+    "birthday": "1911-25-10",
+    "ip": "204.20.162.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Success hear best must line purpose. Wear how standard respond.\nMusic do run investment note as. Baby country thought bill similar. Decide conference environmental let like before show.",
+        "bio": "Determine sort whole read week. Peace media agent beat outside might thank. Mean marriage process center a attack.\nNeed plan total tax firm environmental. Speak chair visit chance language father."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
