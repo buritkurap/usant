@@ -1,0 +1,25 @@
+{
+    "name": "William Lucas",
+    "age": 109,
+    "address": {
+        "street": "Elizabeth Wall",
+        "city": "Hayesville",
+        "state": "Oregon",
+        "zip": "68682"
+    },
+    "contact": {
+        "phone": "8313602861",
+        "servicePhone": "800279280"
+    },
+    "birthday": "1916-29-09",
+    "ip": "155.3.26.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Paper company rise a type. Improve history above measure see same.\nNeed property think his. Understand represent executive page.",
+        "bio": "Water suddenly work sport wide yard collection. Represent fear act recent garden including instead. Degree about dream."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
