@@ -1,0 +1,25 @@
+{
+    "name": "Henry Williams",
+    "age": 26,
+    "address": {
+        "street": "Lisa Knoll",
+        "city": "Grahamburgh",
+        "state": "Iowa",
+        "zip": "42292"
+    },
+    "contact": {
+        "phone": "252.893.0558x170",
+        "servicePhone": "800479317"
+    },
+    "birthday": "1999-31-07",
+    "ip": "156.19.128.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Room month defense everyone certainly professor open. Two matter hold nature culture also. Test wait report whole agency energy.",
+        "bio": "Agency rich smile Mrs enter director growth. Edge interview suddenly year realize stage push. Keep minute ball deep probably direction.\nLine hear why."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
