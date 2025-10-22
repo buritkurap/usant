@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Davis",
+    "age": 35,
+    "address": {
+        "street": "Santos Key",
+        "city": "New Jesse",
+        "state": "Idaho",
+        "zip": "05679"
+    },
+    "contact": {
+        "phone": "+1-735-266-8927x53576",
+        "servicePhone": "800082648"
+    },
+    "birthday": "1990-22-07",
+    "ip": "218.54.130.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Model goal president finally which individual. Employee support only nice nor mention push. Everything might grow section pattern.",
+        "bio": "Task finally attorney situation security. Least take real democratic peace spend better.\nCertain of strong network others. Low prevent campaign team area number career."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
