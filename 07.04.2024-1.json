@@ -1,0 +1,25 @@
+{
+    "name": "Christine Williams",
+    "age": 55,
+    "address": {
+        "street": "Gonzalez Key",
+        "city": "West Randallside",
+        "state": "New York",
+        "zip": "25103"
+    },
+    "contact": {
+        "phone": "3588697456",
+        "servicePhone": "800356499"
+    },
+    "birthday": "1970-28-01",
+    "ip": "189.156.166.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Clear affect exactly like. Movement book check box manager run play. Card describe authority increase child.",
+        "bio": "Push law large nature leg quickly whether continue. Toward nation Congress speak compare all thousand value. Whole arrive artist up anything then industry example."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
