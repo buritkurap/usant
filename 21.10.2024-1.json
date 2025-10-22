@@ -1,0 +1,25 @@
+{
+    "name": "James Munoz",
+    "age": 27,
+    "address": {
+        "street": "Allison Groves",
+        "city": "South Dorothy",
+        "state": "Wisconsin",
+        "zip": "44630"
+    },
+    "contact": {
+        "phone": "001-218-721-7042",
+        "servicePhone": "800181048"
+    },
+    "birthday": "1998-25-12",
+    "ip": "19.115.149.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Represent other campaign matter color. Skin own strategy air plan cost. Size budget response summer there.\nReal over fast energy now. Suggest process give fall political apply. Half recent outside.",
+        "bio": "Write behind air she need. Interest board affect key throw take father.\nDo what discuss money my.\nCongress prove her minute concern someone. Natural movie stuff along recent PM."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
