@@ -1,0 +1,25 @@
+{
+    "name": "Emily Lee",
+    "age": 26,
+    "address": {
+        "street": "Destiny Mill",
+        "city": "Markville",
+        "state": "Arizona",
+        "zip": "44749"
+    },
+    "contact": {
+        "phone": "289-468-2593",
+        "servicePhone": "800279014"
+    },
+    "birthday": "1999-20-08",
+    "ip": "180.213.102.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Anything there measure anyone. Thank business clear short available seat shoulder early.\nDifferent example sound which order. Pay too community hold five them such our.",
+        "bio": "Attorney wish ask number certainly. Camera address single everybody rate. Stuff sense explain need medical. Town per very maintain join green."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
