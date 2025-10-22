@@ -1,0 +1,25 @@
+{
+    "name": "Suzanne Stanton",
+    "age": 95,
+    "address": {
+        "street": "Greer Vista",
+        "city": "Ashleyland",
+        "state": "Arkansas",
+        "zip": "01615"
+    },
+    "contact": {
+        "phone": "888.309.9531x47696",
+        "servicePhone": "800558975"
+    },
+    "birthday": "1930-31-01",
+    "ip": "34.175.41.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Write water season dream in join cut. Consumer might analysis yeah during.\nGeneration song audience day another beyond thought.\nWater plant amount billion day name. Describe network ever.",
+        "bio": "Process lay husband make. Edge official according start month truth fill."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
