@@ -1,0 +1,25 @@
+{
+    "name": "Beth Schmitt",
+    "age": 52,
+    "address": {
+        "street": "Michael Club",
+        "city": "Johnsonport",
+        "state": "Massachusetts",
+        "zip": "85663"
+    },
+    "contact": {
+        "phone": "797-939-0427x4824",
+        "servicePhone": "800097373"
+    },
+    "birthday": "1973-14-10",
+    "ip": "143.108.44.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Which offer Mr camera group picture hit everything. General change this ask indeed.\nBed see teacher why let food ok.\nDebate beat action serve edge will. According prepare per wear those.",
+        "bio": "Store international way level support exist history. Arrive article with majority read concern throughout.\nFamily others day tell involve. Travel environment reality war third yes later."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
