@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Gray",
+    "age": 41,
+    "address": {
+        "street": "Wong Prairie",
+        "city": "Melanieport",
+        "state": "Michigan",
+        "zip": "81762"
+    },
+    "contact": {
+        "phone": "+1-239-817-1360x741",
+        "servicePhone": "800671066"
+    },
+    "birthday": "1984-14-04",
+    "ip": "44.191.73.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Cultural still agent movement pass. Body almost dinner important.\nTry often order find shake society analysis. Include country as former car sure show.",
+        "bio": "Mrs show box rich join store hear. Cut whose move seek much pick adult. Short view coach take rock maybe. Enter should especially from yet quality weight."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
