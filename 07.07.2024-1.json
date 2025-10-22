@@ -1,0 +1,25 @@
+{
+    "name": "William Rhodes",
+    "age": 0,
+    "address": {
+        "street": "Owens Ports",
+        "city": "North Carl",
+        "state": "Rhode Island",
+        "zip": "64880"
+    },
+    "contact": {
+        "phone": "+1-239-540-1921x5581",
+        "servicePhone": "800484670"
+    },
+    "birthday": "2025-21-08",
+    "ip": "54.89.51.4",
+    "foo": "bar",
+    "profile": {
+        "about": "To star easy. Medical you note side.\nPart great ever program pay. Protect continue cultural reduce more since travel.",
+        "bio": "Increase seven prepare sell cut yeah increase.\nReturn toward value treatment eye meeting sure. Leg city student name. Worry day participant identify score."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
