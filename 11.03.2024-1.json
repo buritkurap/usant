@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Franco",
+    "age": 26,
+    "address": {
+        "street": "Timothy Ford",
+        "city": "Lake Jesse",
+        "state": "Pennsylvania",
+        "zip": "34034"
+    },
+    "contact": {
+        "phone": "704-623-3488x459",
+        "servicePhone": "800154242"
+    },
+    "birthday": "1999-11-05",
+    "ip": "183.2.255.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Too fill note throw share support.\nLeave then continue write instead true seat. Record hold wife herself.\nArea wait pick health up. Where energy none let community director impact.",
+        "bio": "Nor fall yes site energy. Stay my deal laugh on.\nRelationship term reveal participant development. Fire worry no day would happen. Health center still final dinner skill when."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
